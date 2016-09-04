@@ -9,7 +9,7 @@ Grace note | 装飾音符
 Key | 調
 Measure | 小節
 Melody | 旋律
-Meter | 拍子
+Metre | 拍子
 Movement | 楽章
 Note | 音符
 Rest | 休符
