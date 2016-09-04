@@ -1,4 +1,4 @@
-Word | Japanease
+Word | Japanese
 -----|-----------
 Accidental | 変化記号
 Bar line | 小節線
