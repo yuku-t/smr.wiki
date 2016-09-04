@@ -1,0 +1,2 @@
+- [abc:standard:v2.1 [abc wiki]](http://abcnotation.com/wiki/abc:standard:v2.1)
+- [ABC notation 2.0 - BNF specification](https://web.archive.org/web/20120210185443/http://www.norbeck.nu/abc/bnf/abc20bnf.htm)
